@@ -9,3 +9,4 @@ email = input("Enter email: ")
 
 print("Student Details:")
 print(student(name, usn, college, city, email))
+print("Thank you:")
